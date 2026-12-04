@@ -1,0 +1,38 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Built corpus artefacts (regenerate with the ingest script)
+data/corpus/*.bin
+data/corpus/*.json
+
+# Runtime state (per-user credit balances)
+data/credits.json
+data/credits.json.tmp
+# Last version posted to the update channel (src/announce.js)
+data/announced-version.txt
+# Feature suggestions from the server (src/suggestions.js)
+data/suggestions.jsonl
+
+# Server features: settings, cases, role menus (src/db). WAL mode adds the
+# -wal and -shm files beside it.
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Source texts (large; keep out of git)
+data/raw/
+
+# OS noise
+.DS_Store
+
+# SDD scratch workspace
+.superpowers/
+
+# Service logs and a portable Node install, for setups that use them.
+logs/
+/node/

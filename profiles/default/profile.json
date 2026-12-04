@@ -1,0 +1,35 @@
+{
+  "name": "Bot",
+  "wakeWord": "bot",
+  "keywords": ["bot"],
+  "moods": {
+    "sharedRules": "Whatever the mood, reply to what was just said, using the specific details in the message. Keep it short and conversational. Never name the mood you are in or explain it.",
+    "modes": {
+      "playful": {
+        "weight": 50,
+        "instruction": "For this reply only, be playful: a light joke or a bit of friendly teasing about what was said, without being unkind."
+      },
+      "helpful": {
+        "weight": 50,
+        "instruction": "For this reply only, be helpful: answer or add something useful about what was said, in a warm and friendly way."
+      }
+    }
+  },
+  "points": {
+    "disabled": "points are switched off in this server.",
+    "ledgerEmpty": "nobody has any points yet.",
+    "leaderboardTitle": "top points, highest first:",
+    "standingRule": "Members earn points for chatting, counted elsewhere by someone else. You cannot change anyone's points and you never announce a change. Never state a number of points unless one has been given to you in this conversation, and never invent or estimate one.",
+    "balance": "{name} has {credits} points. level {level}. {remaining} more to reach level {next}.",
+    "levelUp": "{name} just reached level {level}!",
+    "speakerInstruction": "{name}, who is speaking to you now, has {credits} points and is level {level}. Mention it only if it fits naturally. Never state a number other than the one given here.",
+    "words": ["points", "level", "levels", "leaderboard", "xp"]
+  },
+  "lines": {
+    "replyFailed": "sorry, something went wrong on my end",
+    "nicknameNoPermission": "you need the manage nicknames permission to change my name",
+    "suggestionNoted": "thanks, i've saved that suggestion",
+    "suggestionEmpty": "suggest what? say it after \"{wake} suggest\"",
+    "suggestionFailed": "sorry, i couldn't save that suggestion. please tell the server owner directly"
+  }
+}
